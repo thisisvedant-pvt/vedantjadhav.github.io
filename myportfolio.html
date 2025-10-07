@@ -1,0 +1,98 @@
+<!DOCTYPE html><html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Vedant Jadhav | Revit & HVAC Portfolio</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg-light: #f8f9fa;
+      --bg-dark: #0a0f24;
+      --text-light: #ffffff;
+      --text-dark: #222;
+      --primary: #00c3ff;
+    }body {font-family: 'Poppins', sans-serif; margin: 0; transition: background 0.3s, color 0.3s;}
+header {padding: 2rem; text-align: center; transition: background 0.3s;}
+header h1 {margin: 0; font-size: 2.2rem;}
+header p {margin-top: 0.5rem; font-size: 1.1rem;}
+nav {text-align: center; padding: 0.6rem; transition: background 0.3s;}
+nav a {margin: 0 1rem; text-decoration: none; font-weight: 500; transition: color 0.3s;}
+section {padding: 2rem; max-width: 1000px; margin: auto;}
+.projects {display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 1.5rem;}
+.project-card {background: inherit; border-radius: 12px; box-shadow: 0 4px 10px rgba(0,0,0,0.1); overflow: hidden; transition: transform 0.3s, box-shadow 0.3s;}
+.project-card:hover {transform: translateY(-5px); box-shadow: 0 6px 15px rgba(0,0,0,0.2);}
+.project-card img {width: 100%; height: 200px; object-fit: cover; border-radius: 12px 12px 0 0;}
+.project-card .info {padding: 1rem;}
+.project-card h3 {margin-top: 0;}
+footer {text-align: center; padding: 1.5rem; margin-top: 2rem;}
+.contact a {text-decoration: none; color: var(--primary);}
+
+/* Dark Mode Styles */
+body.dark {background: var(--bg-dark); color: var(--text-light);}
+body.dark header, body.dark nav, body.dark footer {background: #111730; color: var(--text-light);}
+body.dark .project-card {box-shadow: 0 4px 10px rgba(255,255,255,0.05);}
+body.dark nav a {color: var(--text-light);}
+body.dark nav a:hover {color: var(--primary);}
+
+/* Smooth scroll */
+html {scroll-behavior: smooth;}
+
+/* Button */
+.toggle-btn {position: fixed; top: 1rem; right: 1rem; background: var(--primary); color: #fff; border: none; padding: 0.5rem 1rem; border-radius: 5px; cursor: pointer; transition: background 0.3s;}
+.toggle-btn:hover {background: #00a1d1;}
+
+  </style>
+</head>
+<body>
+  <button class="toggle-btn" onclick="toggleDarkMode()">Toggle Dark Mode</button>  <header>
+    <h1>Vedant Jadhav</h1>
+    <p>Automobile Engineer | Revit MEP & HVAC Design Enthusiast</p>
+  </header>  <nav>
+    <a href="#about">About</a>
+    <a href="#projects">Projects</a>
+    <a href="#resume">Resume</a>
+    <a href="#contact">Contact</a>
+  </nav>  <section id="about">
+    <h2>About Me</h2>
+    <p>I'm an Automobile Engineering student passionate about HVAC and MEP system design. I specialize in AutoCAD and Revit MEP, focusing on efficient duct layouts, load analysis, and BIM coordination. My goal is to create sustainable, data-driven building systems using modern design tools.</p>
+  </section>  <section id="projects">
+    <h2>My Projects</h2>
+    <div class="projects">
+      <div class="project-card">
+        <img src="https://images.unsplash.com/photo-1581093458791-9d1cc3c45a4b" alt="HVAC Layout">
+        <div class="info">
+          <h3>HVAC Duct Layout (AutoCAD)</h3>
+          <p>Designed a 2D HVAC layout plan with duct sizing and diffuser placement for an office space using AutoCAD 2024.</p>
+        </div>
+      </div><div class="project-card">
+    <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c" alt="Revit MEP Model">
+    <div class="info">
+      <h3>Revit MEP 3D Model</h3>
+      <p>Created a 3D duct and piping system model with Revit MEP, showcasing equipment coordination and air distribution.</p>
+    </div>
+  </div>
+
+  <div class="project-card">
+    <img src="https://images.unsplash.com/photo-1600132806370-b2cf0d3a1d5e" alt="Mechanical Room">
+    <div class="info">
+      <h3>Mechanical Room Design</h3>
+      <p>Modeled an equipment room layout including AHU, chillers, and pumps, ensuring proper clearance and accessibility.</p>
+    </div>
+  </div>
+</div>
+
+  </section>  <section id="resume">
+    <h2>Resume & Certifications</h2>
+    <p>Download my latest <a href="#">Resume (PDF)</a> and view my Autodesk and Coursera certifications related to HVAC design and BIM modeling.</p>
+  </section>  <section id="contact" class="contact">
+    <h2>Contact Me</h2>
+    <p>Email: <a href="mailto:vedant@example.com">vedant@example.com</a></p>
+    <p>LinkedIn: <a href="https://linkedin.com/in/vedantjadhav">linkedin.com/in/vedantjadhav</a></p>
+  </section>  <footer>
+    <p>© 2025 Vedant Jadhav | Designed with passion for HVAC & Revit BIM</p>
+  </footer>  <script>
+    function toggleDarkMode() {
+      document.body.classList.toggle('dark');
+    }
+  </script></body>
+</html>
